@@ -1,0 +1,24 @@
+Copyright (c) 2026 Agus Basari. All rights reserved.
+
+LaporRHK — Binary Distribution License
+
+1. This repository distributes compiled application binaries and user
+   documentation only. Source code is not included and no rights to the
+   source code are granted.
+
+2. You may download and use the application binary for personal or internal
+   organizational use, free of charge, subject to the applicable service
+   terms (server account, quotas, Google Drive, e-Kinerja BKN).
+
+3. You may not reverse engineer, decompile, disassemble, modify, or
+   redistribute the binary for commercial resale without prior written
+   permission from the copyright holder.
+
+4. The software is provided "AS IS", without warranty of any kind. The
+   copyright holder is not liable for any damages arising from its use,
+   including data loss or inaccuracies in generated reports.
+
+5. Third-party components included in the binary (WordCraft CLI, fonts,
+   libraries) remain subject to their respective open-source licenses.
+
+For support, contact the repository owner.
